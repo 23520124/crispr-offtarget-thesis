@@ -1,0 +1,13 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+imbalanced-learn
+tensorflow
+jupyter
+notebook
+ipykernel
+pyyaml
+tqdm
+pytest

@@ -1,0 +1,12 @@
+seed: 42
+
+data:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  default_file: SITE.csv
+
+eda:
+  sequence_length: 20
+  save_figures: true
+  figure_dir: reports/figures
+  table_dir: reports/tables

@@ -1,0 +1,17 @@
+seed: 42
+
+data:
+  train_file: data/processed/site_encoded.npz
+  test_size: 0.2
+  validation_size: 0.1
+
+model:
+  type: cnn
+  input_shape: [8, 23, 1]
+  batch_size: 128
+  epochs: 30
+  learning_rate: 0.001
+
+output:
+  model_dir: models
+  results_dir: results

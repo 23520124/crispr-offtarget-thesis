@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables
+.env
+
+# Data and outputs
+data/raw/*
+data/interim/*
+data/processed/*
+models/*
+results/*
+reports/figures/*
+reports/tables/*
+
+# Keep folder structure
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
+!results/.gitkeep
+!reports/figures/.gitkeep
+!reports/tables/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
